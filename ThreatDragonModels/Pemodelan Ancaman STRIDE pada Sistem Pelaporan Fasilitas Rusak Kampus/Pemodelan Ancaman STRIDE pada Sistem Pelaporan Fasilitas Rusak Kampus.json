@@ -1,0 +1,25 @@
+{
+  "version": "2.6.2",
+  "release_version": "",
+  "released_at": "",
+  "summary": {
+    "title": "Pemodelan Ancaman STRIDE pada Sistem Pelaporan Fasilitas Rusak Kampus",
+    "owner": "Kevin Phadlya Putra Caniago",
+    "description": "Pelapor (mahasiswa/dosen/staf) login, lalu mengirim laporan berisi deskripsi, lokasi, dan foto kerusakan. Backend menyimpan data laporan di Database Laporan dan foto di Penyimpanan Foto. Admin sarpras memverifikasi laporan, menentukan prioritas, dan menugaskan teknisi. Teknisi memperbarui status dan mengunggah foto bukti perbaikan. Pelapor dapat melihat status laporannya, dan admin dapat melihat rekap seluruh laporan.\n\nAset yang dilindungi: data laporan dan identitas pelapor, foto (bisa memuat wajah dan metadata lokasi), status dan prioritas laporan, log audit, akun pengguna, dan ketersediaan layanan.\n\nDi luar lingkup: pengiriman notifikasi email/WA, anggaran dan pembelian suku cadang, serta penjadwalan teknisi.\n\nAsumsi:\n\nAsumsi: login memakai akun kampus (SSO), sedangkan layanan autentikasinya di luar lingkup.\nAsumsi: komunikasi browser ke backend memakai HTTPS.\nAsumsi: peran (pelapor, teknisi, admin) disimpan di Database Laporan dan dicek oleh backend.\nAsumsi: Penyimpanan Foto hanya diakses lewat backend, tetapi konfigurasinya belum diverifikasi.\nAsumsi: ID laporan berurutan (1, 2, 3, ...) dan log audit berada di Database Laporan.",
+    "id": 0
+  },
+  "detail": {
+    "contributors": [
+      {
+        "name": "Kevin Benediktus Purba"
+      },
+      {
+        "name": "Nashir Khoirul Huda"
+      }
+    ],
+    "diagrams": [],
+    "diagramTop": 0,
+    "reviewer": "",
+    "threatTop": 0
+  }
+}
